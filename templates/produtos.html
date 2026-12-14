@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Amigo Fiel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='produtos.css') }}">
+</head>
+
+<body class="body-index">
+    <header>
+        <nav>
+            <a href="/home">Home</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/produtos">Produtos</a>
+            <a href="/parceiros">Nossos Parceiros</a>
+            <a href="/sobre">Sobre Nós</a>
+        </nav>
+    </header>
+
+    <div>
+        <h1>Amigo Fiel Pet Shop - Nossos Produtos</h1>
+        <img src="{{ url_for('static', filename='img/pet.png') }}" alt="Logo Amigo Fiel Pet Shop" width="180">
+
+        <h2>Rações Super Premium</h2>
+        <p>Pacotes para cães e gatos filhotes, adultos e castrados das melhores marcas</p>
+        <p><strong>A partir de R$ 45,00</strong></p>
+        <hr>
+
+        <h2>Petiscos Naturais e Ossinhos</h2>
+        <p>Bifinhos, biscoitos funcionais e ossos naturais sem conservantes</p>
+        <p><strong>A partir de R$ 15,00</strong></p>
+        <hr>
+
+        <h2>Brinquedos e Caminhas</h2>
+        <p>Bolinhas interativas, arranhadores, coleiras e camas acolchoadas</p>
+        <p><strong>A partir de R$ 25,00</strong></p>
+
+        <br>
+        <p><a href="/home"><strong>&larr; Voltar para a Home</strong></a></p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Amigo Fiel Pet Shop - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+.body-index {
+    background-image: url('/static/img/banho.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    text-decoration: none;
+    color: #3a556a;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #d98a3c;
+}
+
+div {
+    background-color: rgba(255, 255, 255, 0.92);
+    width: 65%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+h1, h2 {
+    color: #3a556a;
+}
+
+strong {
+    color: #d98a3c;
+    font-size: 17px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e0e6ea;
+    margin: 20px auto;
+    width: 80%;
+}
+
+footer {
+    background-color: #3a556a;
+    color: white;
+    padding: 15px;
+    margin-top: auto;
+}

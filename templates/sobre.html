@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós - Patas &amp; Amor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='sobre.css') }}">
+</head>
+
+<body class="body-index">
+    <header>
+        <nav>
+            <a href="/home">Home</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/produtos">Produtos</a>
+            <a href="/parceiros">Nossos Parceiros</a>
+            <a href="/sobre">Sobre Nós</a>
+        </nav>
+    </header>
+
+    <div>
+        <h1>Patas &amp; Amor Pet Shop - Sobre Nós</h1>
+        <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo Patas e Amor" width="180">
+
+        <h2>Nossa História</h2>
+        <p>O Patas &amp; Amor Pet Shop nasceu da paixão pelos animais e do desejo de oferecer um atendimento acolhedor, seguro e cheio de carinho para cães e gatos.</p>
+        <hr>
+
+        <h2>Nossa Missão</h2>
+        <p>Promover saúde, bem-estar e alegria para o seu melhor amigo, com profissionais dedicados e produtos selecionados.</p>
+        <hr>
+
+        <h2>Nossos Valores</h2>
+        <p><strong>Amor aos animais, transparência, higiene e respeito em cada atendimento.</strong></p>
+
+        <br>
+        <p><a href="/home"><strong>&larr; Voltar para a Home</strong></a></p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Patas &amp; Amor Pet Shop - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
